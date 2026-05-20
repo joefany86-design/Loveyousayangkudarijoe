@@ -165,13 +165,14 @@ function PhotoGallery() {
   const [isAutoPlaying, setIsAutoPlaying] = useState(true)
 
   const photos = [
-    { src: '/couple1.png', caption: 'Di bawah pohon sakura, cinta kita mekar...' },
-    { src: '/roses.png', caption: 'Seperti mawar yang indah, kamu selalu mempesona' },
-    { src: '/dinner.png', caption: 'Setiap momen bersamamu adalah makan malam yang istimewa' },
-    { src: '/cake.png', caption: 'Selamat ulang tahun, sayangku!' },
-    { src: '/couple2.png', caption: 'Berjalan bersamamu di setiap senja...' },
-    { src: '/loveletter.png', caption: 'Surat cinta ini untukmu, dari lubuk hatiku' },
-    { src: '/starrynight.png', caption: 'Di bawah bintang, aku bersyukur memilikimu' },
+    { src: '/foto2.jpg', caption: 'Momen terindah bersamamu, senyummu adalah duniaku 💕' },
+    { src: '/foto4.jpg', caption: 'Setiap detik bersamamu adalah kenangan yang tak terlupakan 🌹' },
+    { src: '/foto1.jpg', caption: 'Kamu adalah alasan di balik setiap senyumku ✨' },
+    { src: '/foto5.jpg', caption: 'Di mataku, kamu adalah yang paling sempurna 💖' },
+    { src: '/foto3.jpg', caption: 'Bersamamu, dunia terasa lebih indah dan bermakna 🌸' },
+    { src: '/foto6.jpg', caption: 'Tawa mu adalah melodi terindah di hidupku 🎶' },
+    { src: '/foto7.jpg', caption: 'Cintaku untukmu tumbuh lebih dalam setiap harinya 💗' },
+    { src: '/foto8.jpg', caption: 'Selamat ulang tahun, sayangku! Kamu adalah hadiah terindah 🎂' },
   ]
 
   useEffect(() => {
@@ -448,8 +449,8 @@ export default function Home() {
         <div className="text-center px-6 fade-in-up relative z-20">
           <div className="mb-8 float-animation inline-block">
             <img
-              src="/heartlogo.png"
-              alt="Love Heart"
+              src="/foto5.jpg"
+              alt="Sayangku"
               className="w-40 h-40 md:w-56 md:h-56 rounded-full object-cover mx-auto pulse-glow"
             />
           </div>
