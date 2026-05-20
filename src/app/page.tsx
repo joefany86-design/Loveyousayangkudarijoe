@@ -125,7 +125,7 @@ function MusicPlayer() {
         loop
         preload="none"
       >
-        <source src="https://cdn.pixabay.com/audio/2024/11/01/audio_071ef1a310.mp3" type="audio/mpeg" />
+        <source src="/musik.mp3" type="audio/mpeg" />
       </audio>
       <button
         onClick={toggleMusic}
